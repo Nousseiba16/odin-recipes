@@ -1,3 +1,7 @@
+body{
+    background: #FAEEDA;
+}
+
 h1 , ul, li{
     margin: 10px;
     padding: 20px;
@@ -6,8 +10,17 @@ h1 , ul, li{
 }
 
 h1{
-    color: blueviolet;
-    background-color: bisque;
+    color: #633806;
+   
     font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    
+}
+a{
+    color:#993C1D ;
+    margin: 16px;
+}
+
+ul{
     text-align: center;
 }
